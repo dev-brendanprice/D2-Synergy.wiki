@@ -37,7 +37,7 @@
 
 You can now see your new applications' credentials. We are going use this for [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#set-up-workspace)
 
-(1) **Note:** Refer to step x of [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#set-up-workspace) for a port number
+(1) **Note:** Refer to step 2 of [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#set-up-workspace) for a port number
 
 ## Set-Up Workspace
 **Setting up your workspace includes, making sure your chosen port is free, and entering Bungie.net application credentials.**
