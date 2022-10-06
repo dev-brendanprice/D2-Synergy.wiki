@@ -7,5 +7,5 @@
 <br>
 
 ## Contribution
-* Developer Guide
+* [Developer Guide](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide)
 
