@@ -4,6 +4,8 @@
 
 * This project is originally developed on by one person (that's me!), who is currently a student studying cs, I would like to use this knowledge to my advantage and give back to the community.
 
-## Contribution (Workspace) setup
+<br>
+
+## Contribution Setup
 * Contribution Guide
 
