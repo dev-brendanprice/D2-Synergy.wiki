@@ -47,3 +47,10 @@ You can now see your new applications' credentials. We are going use this for [S
 `Base64.encode("<clientid>:<clientsecret>")`
 4. Enter the remaining corresponding values for your Bungie.net Application, into `.env`
 5. Change port in the `HOME_URL` `.env` variable, to the port that you chose.
+
+### Configure Development Server
+**We now have to install all the packages and use the command(s), that are listed inside of `package.json`.**
+1. Open a new terminal in VSC and enter `npm i`. This will install all the packages required to run D2 Synergy in development mode.
+2. We have all the modules installed to `node_modules`. Now we can run `npm run dev` to start the dev server.
+
+Your default web browser will open the dev server URL at `http://localhost:<chosenport>`
