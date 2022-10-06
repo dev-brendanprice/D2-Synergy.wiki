@@ -2,7 +2,7 @@
 
 **D2 Synergy is nifty little web application that makes use of the Bungie.net API to collate progression objectives, from a users Destiny 2 account, and optimise them in a way that will allow the player to view the most synergies. Doing so will decrease the amount of precious time that one has to spend for an almost imaginary number to increase. D2 Synergy takes bounties, seasonal challenges, mods, perks and will find synergies between all of them. For now, the scope of this project is solely on bounties and seasonal challenges. D2 Synergy features a clean UI that is easy to understand and offers accessibility options.**
 
-* This project is originally developed on by one person (that's me!), who is currently a student studying cs, I would like to use this knowledge to my advantage and give back to the community.
+* This project is originally developed by one person (that's me!), I am currently studying cs, and I would like to use this knowledge to my advantage and give back to the community.
 
 <br>
 
