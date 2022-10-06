@@ -6,6 +6,6 @@
 
 <br>
 
-## Contribution Setup
-* Contribution Guide
+## Contribution
+* Developer Guide
 
