@@ -1,10 +1,10 @@
 # Developer Guide
 
 **This guide features all the information you will need to know to contribute, like:**
-* [Prerequisites](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/_edit#prerequisites)
-* [Fork Repository](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/_edit#fork-repository)
-* [Create Bungie.net Application](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/_edit#create-bungienet-application)
-* [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide/_edit#set-up-workspace)
+* [Prerequisites](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/#prerequisites)
+* [Fork Repository](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/#fork-repository)
+* [Create Bungie.net Application](https://github.com/brendanprice2003/D2-Synergy/wiki/Contribution-Guide/#create-bungienet-application)
+* [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide/#set-up-workspace)
 * Configure Development Server
 
 ## Prerequisites
