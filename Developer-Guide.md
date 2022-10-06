@@ -5,7 +5,7 @@
 * [Fork Repository](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#fork-repository)
 * [Create Bungie.net Application](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#create-bungienet-application)
 * [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#set-up-workspace)
-* Configure Development Server
+* [Configure Development Server](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#configure-development-server)
 
 ## Prerequisites
 * [Node.js](https://nodejs.org/en/download/) v16+
