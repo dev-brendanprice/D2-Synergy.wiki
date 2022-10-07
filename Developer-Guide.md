@@ -47,8 +47,8 @@ You can now see your new applications' credentials. We are going use this for [S
 3. Create a `.env` in the root directory
 4. Base64 encode your client id and client secret together in the following format to get the `AUTH` `.env` variable:<br>
 In JavaScript you would do: `Base64.encode("<clientid>:<clientsecret>")`
-5. 
-6. Change port in the `HOME_URL` `.env` variable, to the port that you chose.
+5. Set `CLIENT_ID` as your client id and `API_KEY` as your API key
+6. Change the port in `HOME_URL` to the port that you chose.
 
 ### Configure Development Server
 **We now have to install all the packages and use the command(s), that are listed inside of `package.json`.**
