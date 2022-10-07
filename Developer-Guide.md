@@ -58,3 +58,5 @@ In JavaScript you would do: `Base64.encode("<clientid>:<clientsecret>")`
 Your default web browser will open the dev server URL at `http://localhost:<chosenport>`.
 
 The dev server runs on snowpack.js which means that every time you make a change to the code, It will update the code on the server. It will only automatically refresh the page if you make changes to the direct source code e.g. `index.js` and `index.html`, as opposed to references such as: `ModuleScript.js` and `MatchProps.js`.
+
+**Please read [Contributing.md](https://github.com/brendanprice2003/D2-Synergy/blob/main/CONTRIBUTING.md)**
