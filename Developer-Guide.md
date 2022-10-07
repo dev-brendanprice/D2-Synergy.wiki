@@ -27,13 +27,14 @@
 ## Create Bungie.net Application
 **In other words, this is getting your own API key, so that you are able to access the API and fetch player data.**
 
-1. Navigate to [Bungie.net Developer Portal](https://www.bungie.net/en/Application)
-2. Click "Create New App" and give your app a name
-3. Set the OAuth Client Type to `Confidential`
-4. Set the Redirect URL to `https://localhost:<portgoeshere>/user.html` (1)
-5. Check all the boxes under Scope, except for `Read your Destiny 1 Vendor and Advisor information
-6. Set the Origin Header to `http://localhost<portgoeshere>` (1)
-7. Check the box at the bottom to agree to the ToS and then click "Create New App"
+1. Sign into Bungie.net
+2. Navigate to [Bungie.net Developer Portal](https://www.bungie.net/en/Application)
+3. Click "Create New App" and give your app a name
+4. Set the OAuth Client Type to `Confidential`
+5. Set the Redirect URL to `https://localhost:<portgoeshere>/user.html` (1)
+6. Check all the boxes under Scope, except for `Read your Destiny 1 Vendor and Advisor information
+7. Set the Origin Header to `http://localhost:<portgoeshere>` (1)
+8. Check the box at the bottom to agree to the ToS and then click "Create New App"
 
 You can now see your new applications' credentials. We are going use this for [Set-Up Workspace](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#set-up-workspace)
 
@@ -43,14 +44,17 @@ You can now see your new applications' credentials. We are going use this for [S
 **Setting up your workspace includes, making sure your chosen port is free, and entering Bungie.net application credentials.**
 1. Open the forked repository in Visual Studio Code
 2. Enter your port of choice, into `snowpack.config.js`, in the `devOptions.port` value. (default is 5500)
-3. Base64 encode your client id and client secret together in the following format to get the `AUTH` `.env` variable:<br>
-`Base64.encode("<clientid>:<clientsecret>")`
-4. Enter the remaining corresponding values for your Bungie.net Application, into `.env`
-5. Change port in the `HOME_URL` `.env` variable, to the port that you chose.
+3. Create a `.env` in the root directory
+4. Base64 encode your client id and client secret together in the following format to get the `AUTH` `.env` variable:<br>
+In JavaScript you would do: `Base64.encode("<clientid>:<clientsecret>")`
+5. 
+6. Change port in the `HOME_URL` `.env` variable, to the port that you chose.
 
 ### Configure Development Server
 **We now have to install all the packages and use the command(s), that are listed inside of `package.json`.**
 1. Open a new terminal in VSC and enter `npm i`. This will install all the packages required to run D2 Synergy in development mode.
 2. We have all the modules installed to `node_modules`. Now we can run `npm run dev` to start the dev server.
 
-Your default web browser will open the dev server URL at `http://localhost:<chosenport>`
+Your default web browser will open the dev server URL at `http://localhost:<chosenport>`.
+
+The dev server runs on snowpack.js which means that every time you make a change to the code, It will update the code on the server. It will only automatically refresh the page if you make changes to the direct source code e.g. `index.js` and `index.html`, as opposed to references such as: `ModuleScript.js` and `MatchProps.js`.
