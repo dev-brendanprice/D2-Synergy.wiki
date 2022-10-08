@@ -59,4 +59,4 @@ Your default web browser will open the dev server URL at `http://localhost:<chos
 
 The dev server runs on snowpack.js which means that every time you make a change to the code, It will update the code on the server. It will only automatically refresh the page if you make changes to the direct source code e.g. `index.js` and `index.html`, as opposed to references such as: `ModuleScript.js` and `MatchProps.js`.
 
-**Please read [Contributing.md](https://github.com/brendanprice2003/D2-Synergy/blob/main/CONTRIBUTING.md) for contributing standards.**
+**Please read [Contributing.md](https://github.com/brendanprice2003/D2-Synergy/blob/main/CONTRIBUTING.md) for contributing standards and more IMPORTANT information.**
