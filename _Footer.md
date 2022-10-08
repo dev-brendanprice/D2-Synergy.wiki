@@ -1,1 +1,1 @@
-Website: d2synergy.com
+Website: https://d2synergy.com
