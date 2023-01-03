@@ -32,7 +32,7 @@
 3. Click "Create New App" and give your app a name
 4. Set the OAuth Client Type to `Confidential`
 5. Set the Redirect URL to `https://localhost:5500/user.html` (1)
-6. Check all the boxes under Scope, except for `Read your Destiny 1 Vendor and Advisor information
+6. Check all the boxes under Scope, except for `Read your Destiny 1 Vendor and Advisor information`
 7. Set the Origin Header to `http://localhost:5500` (1)
 8. Check the box at the bottom to agree to the ToS and then click "Create New App"
 
@@ -49,17 +49,15 @@ You can now see your new applications' credentials. We are going use this for [S
 In JavaScript you would do: `Base64.encode("<clientid>:<clientsecret>")` (1)
 5. Set `CLIENT_ID` as your client id and `API_KEY` as your API key
 
-(1) `<clientid>` is a field where you replace the entire thing (`<clientid>`) with your client id from your Bungie.net app you just made. This rule applies for every occurrence of `<>` and whatever contents it contains.
+(1) **Note:** `<clientid>` is a field where you replace the entire thing (`<clientid>`) with your client id from your Bungie.net app you just made. This rule applies for every occurrence of `<>` and whatever contents it contains.
 
-**Note:** *If you want to use a port number of your choice, remember to change all references of the default `5500`*
+*If you want to use a port number of your choice, remember to change all references from the default `5500`*
 
 ### Configure Development Server
 **We now have to install all the packages and use the command(s), that are listed inside of `package.json`.**
 1. Open a new terminal in VSC and enter `npm i`. This will install all the packages required to run D2 Synergy in development mode.
 2. We have all the modules installed to `node_modules`. Now we can run `npm run dev` to start the dev server.
 
-Your default web browser will open the dev server URL at `http://localhost:5500`.
-
-The dev server runs on snowpack.js which means that every time you make a change to the code, It will update the code on the server. It will only automatically refresh the page if you make changes to the direct source code e.g. `index.js` and `index.html`, as opposed to references such as: `ModuleScript.js` and `MatchProps.js`.
+*Your default web browser will open the dev server URL at `http://localhost:5500`. The development server runs on snowpack.js which is known as a [Bundler](https://www.snowpack.dev/concepts/how-snowpack-works). Snowpack will also listen for changes and refresh the server automatically.*
 
 **Please read [Contributing.md](https://github.com/brendanprice2003/D2-Synergy/blob/main/CONTRIBUTING.md) for contributing standards and more IMPORTANT information.**
