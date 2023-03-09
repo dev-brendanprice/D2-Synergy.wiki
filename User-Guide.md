@@ -6,7 +6,7 @@
 * Troubleshooting & Contact Me
 
 ## What you need to get started
-* [A Destiny 2 account (Steam, Xbox, PS4, either or)](https://www.bungie.net/7/en/Destiny/Lightfall?gclsrc=aw.ds&gclsrc=aw.ds&utm_source=adwords&utm_campaign=19566623456&utm_term=148099483591&utm_content=648796003151&gsc=1&utm_medium=g_5651567&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&wbraid=CjgKCAiAgaGgBhAzEigAi5jVsRmmva58aNOOL37wacSi0Sh5HnQTeHGrVtU-qo0Sv_Az3YUUGgKOPg&gsid=321fd3bcb8f34f019edfc07bc3c34a74)
+* [A Destiny 2 account (Steam, Xbox, PlayStation, Epic Games, Blizzard)](https://www.bungie.net/7/en/Destiny/Lightfall?gclsrc=aw.ds&gclsrc=aw.ds&utm_source=adwords&utm_campaign=19566623456&utm_term=148099483591&utm_content=648796003151&gsc=1&utm_medium=g_5651567&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&wbraid=CjgKCAiAgaGgBhAzEigAi5jVsRmmva58aNOOL37wacSi0Sh5HnQTeHGrVtU-qo0Sv_Az3YUUGgKOPg&gsid=321fd3bcb8f34f019edfc07bc3c34a74)
 
 ## Authenticating with your Destiny account
 **To authenticate with your Destiny account means that you are giving permission to a third-party application (in this case it's D2 Synergy) to read and/or change your Destiny profile information. This does NOT mean that third-party applications are able to create malice amongst authenticated accounts, as the [API](https://bungie-net.github.io/multi/index.html) restricts such activity.**
