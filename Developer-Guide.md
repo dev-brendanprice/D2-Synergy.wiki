@@ -1,4 +1,3 @@
-# Developer Guide
 
 **This guide features all the information you will need to know to contribute, like:**
 * [Prerequisites](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide#prerequisites)
