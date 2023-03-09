@@ -1,9 +1,9 @@
 **This guide will describe how you should use Synergy, as the title suggests.**
 **Contents:**
 
-* What you (should) need to get started
-* Authenticating with your Destiny account
-* Troubleshooting & Contact Me
+* [What you (should) need to get started](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#what-you-need-to-get-started)
+* [Authenticating with your Destiny account](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
+* [Troubleshooting & Contact Me](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#troubleshooting--contact-me)
 
 ## What you need to get started
 * [A Destiny 2 account (Steam, Xbox, PlayStation, Epic Games, Blizzard)](https://www.bungie.net/7/en/Destiny/Lightfall?gclsrc=aw.ds&gclsrc=aw.ds&utm_source=adwords&utm_campaign=19566623456&utm_term=148099483591&utm_content=648796003151&gsc=1&utm_medium=g_5651567&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&gclid=Cj0KCQiAgaGgBhC8ARIsAAAyLfEoMgTyfqUt1wLo-5bw-L6wcfphZnUAv3k0ZlzXo_ofbxONMhztlikaAqThEALw_wcB&wbraid=CjgKCAiAgaGgBhAzEigAi5jVsRmmva58aNOOL37wacSi0Sh5HnQTeHGrVtU-qo0Sv_Az3YUUGgKOPg&gsid=321fd3bcb8f34f019edfc07bc3c34a74)
