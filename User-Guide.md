@@ -30,6 +30,6 @@ If you encounter long load times, or errors in the console you should try to eit
 **Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element"
 
 ## Contact 
-* [Discord](https://twitter.com/_devbrendan)
+* [Discord](https://discord.gg/6Dbs5tCtZW)
 * [Contact me (Twitter)](https://twitter.com/_devbrendan)
 * [Submit an issue](https://github.com/brendanprice2003/D2-Synergy/issues)
