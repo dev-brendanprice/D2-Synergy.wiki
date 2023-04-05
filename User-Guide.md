@@ -2,7 +2,12 @@
 <br><br>
 **Contents:**
 
-* [Authenticate with Bungie.net](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
+* [How to use Synergy]()
+  * [Authentication](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
+  * [User Interface]()
+  * [Functionality]()
+<br><br>
+* [Q&A]()
 * [Troubleshooting](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#troubleshooting--contact-me)
 * [Contact](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#contact)
 
