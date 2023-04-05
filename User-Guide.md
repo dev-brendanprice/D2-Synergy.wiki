@@ -25,11 +25,11 @@ You can either watch [this video](), or follow the steps shown below.
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
 
 ## Questions and Answers
-**Does Synergy store my platform information such as username or even password?**
-No. As a third-party application, it is not able to even acquire those details as they are handled in a completely different place.
+**Does Synergy store my platform information such as username or even password?**<br>
+*No. As a third-party application, it is not able to even acquire those details as they are handled in a completely different place.*
 
-**Question**
-Answer
+**Question**<br>
+*Answer*
 
 ## Troubleshooting
 
