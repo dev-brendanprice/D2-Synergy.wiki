@@ -1,4 +1,4 @@
-**This guide will describe how you should use Synergy, as the title suggests.**
+**Instructional/Informational User Guide for Synergy.**
 **Contents:**
 
 * [Authenticate with Bungie.net](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
