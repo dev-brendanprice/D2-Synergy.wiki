@@ -28,4 +28,4 @@ If you encounter long load times, or errors in the console (to open the console 
 
 ### Alternatively, you can: 
 * [Submit an issue](https://github.com/brendanprice2003/D2-Synergy/issues)
-* [Contact me (twitter)](https://twitter.com/_devbrendan).**
+* [Contact me (Twitter)](https://twitter.com/_devbrendan).
