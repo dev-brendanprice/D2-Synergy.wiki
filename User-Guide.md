@@ -4,8 +4,6 @@
 
 * [How to use Synergy]()
   * [Authentication](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
-  * [User Interface]()
-  * [Functionality]()
 <br><br>
 * [Questions and Answers]()
 * [Troubleshooting](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#troubleshooting--contact-me)
@@ -13,14 +11,16 @@
 
 # How to use Synergy
 ### Authenticating with your Destiny account
-Authenticating your Destiny account with a third-party application means that you are granting permission for the application to use your profile data such as: progression, inventory items, friend lists, clan roster etc. Giving access to third-party solutions allows for players to organise and change their profile in various ways.
+> Authenticating your Destiny account with a third-party application means that you are granting permission for the application to use your profile data such as: progression, inventory items, friend lists, clan roster etc. Giving access to third-party solutions allows for players to organise and change their profile in various ways. 
+
+> This does NOT mean that the API can be used in malicious ways; Bungie implements various methods to counteract bad actors. Think of the API as a read-only middleman between your profile data and a third-party application.
+
+You can either watch [this video](), or follow the steps shown below.
 
 1. To Authenticate with your Destiny account navigate to the [home page](https://d2synergy.com/) of D2 Synergy
 2. Click "Authorize with Bungie.net"
 3. You should now see the following page, of which displays a selection of platforms. Select your corresponding platform.
 4. Follow the sign-in instructions on-screen and it will redirect you back to D2 Synergy.
-
-Or watch [this video]() which shows the above steps, with a visual guide.
 
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
 
@@ -33,7 +33,7 @@ If you encounter long load times, errors, or errors in the console, you should:
 
 **Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element"
 
-*If all the above fail and D2 Synergy isn't working, please reach out and I will always help.*
+> If all the above fail and D2 Synergy isn't working, please reach out and I will always help.*
 
 ## Contact 
 * [Discord](https://discord.gg/6Dbs5tCtZW)
