@@ -26,4 +26,4 @@ If you encounter long load times, or errors in the console (to open the console 
 1. Refresh the browser
 2. [Clear site data](https://www.howtogeek.com/664912/how-to-clear-storage-and-site-data-for-a-single-site-on-google-chrome/)
 
-**If all fails then please submit and issue [here](https://github.com/brendanprice2003/D2-Synergy/issues) or [contact me](https://twitter.com/_devbrendan).**
+**Alternatively, you can submit an issue [here](https://github.com/brendanprice2003/D2-Synergy/issues) or [contact me](https://twitter.com/_devbrendan).**
