@@ -22,9 +22,11 @@ At this point you should see the page that displays all of your progressions.
 
 ## Troubleshooting & Contact Me
 
-If you encounter long load times, or errors in the console (to open the console press Ctrl+Shift+J or F12) you should try to either:
+If you encounter long load times, or errors in the console you should try to either:
 1. Refresh the browser
 2. [Clear site data](https://www.howtogeek.com/664912/how-to-clear-storage-and-site-data-for-a-single-site-on-google-chrome/)
+
+**Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element"
 
 ### Alternatively, you can: 
 * [Submit an issue](https://github.com/brendanprice2003/D2-Synergy/issues)
