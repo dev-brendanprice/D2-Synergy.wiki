@@ -39,7 +39,7 @@ If you encounter long load times, errors, or errors in the console, you should:
 
 **Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element"
 
-> If all the above fail and D2 Synergy isn't working, please reach out and I will always help.*
+> If all the above fail and D2 Synergy isn't working, please reach out and I will always help.
 
 ## Contact 
 * [Discord](https://discord.gg/6Dbs5tCtZW)
