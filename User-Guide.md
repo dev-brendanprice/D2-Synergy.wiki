@@ -25,21 +25,24 @@ You can either watch [this video](), or follow the steps shown below.
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
 
 ## Questions and Answers
-**Does Synergy store my platform information such as username or even password?**<br>
+**Does Synergy store my platform information such as my password?**<br>
 *No. As a third-party application, it is not able to even acquire those details as they are handled in a completely different place.*
+
+**I found a bug/issue or I have a feature I would like to suggest. What do I do?**<br>
+*You can submit an issue on the [issues page](https://github.com/brendanprice2003/D2-Synergy/issues) for any questions, bugs, and feature suggestions that you may have.*
 
 **Question**<br>
 *Answer*
 
 ## Troubleshooting
 
-If you encounter long load times, errors, or errors in the console, you should:
+If you encounter long load times, bugs, or errors in the console, you should:
 1. Refresh the browser
 2. [Clear site data](https://www.howtogeek.com/664912/how-to-clear-storage-and-site-data-for-a-single-site-on-google-chrome/)
 
-**Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element"
+**Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element", then selecting the "console" tab. If there is an error present in the console, read below for contact methods or make a [GitHub issue](https://github.com/brendanprice2003/D2-Synergy/issues)
 
-> If all the above fail and D2 Synergy isn't working, please reach out and I will always help.
+> Please reach out and I will always help.
 
 ## Contact 
 * [Discord](https://discord.gg/6Dbs5tCtZW)
