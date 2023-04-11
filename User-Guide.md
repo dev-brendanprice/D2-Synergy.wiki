@@ -13,7 +13,7 @@
 ### Authenticating with your Destiny account
 > Authenticating your Destiny account with a third-party application means that you are granting permission for the application to use your profile data such as: progression, inventory items, friend lists, clan roster etc. Giving access to third-party solutions allows for players to organise and change their profile in various ways. 
 
-> This does NOT mean that the API can be used in malicious ways; Bungie implements various methods to counteract bad actors. Think of the API as a read-only middleman between your profile data and a third-party application.
+> This does NOT mean that the API can be used in malicious ways; Bungie implements various methods to counteract bad actors. Think of the API as a read/change-only middleman between your profile data and a third-party application i.e. this means that the API is not able to delete items from your profile.
 
 You can either watch [this video](), or follow the steps shown below.
 
