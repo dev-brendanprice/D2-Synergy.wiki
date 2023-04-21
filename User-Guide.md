@@ -4,8 +4,9 @@
 
 * [How to use Synergy]()
   * [Authentication](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
+  * [Using D2S]()
 <br><br>
-* [Questions and Answers]()
+* [Questions and Answers](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#questions-and-answers)
 * [Troubleshooting](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#troubleshooting--contact-me)
 * [Contact](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#contact)
 
@@ -21,6 +22,9 @@
 4. Follow the sign-in instructions on-screen and it will redirect you back to D2 Synergy.
 
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
+
+## Using D2S
+to:do
 
 ## Questions and Answers
 **Does Synergy store my platform information such as my password?**<br>
