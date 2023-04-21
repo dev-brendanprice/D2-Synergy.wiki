@@ -29,9 +29,6 @@
 **I found a bug/issue or I have a feature I would like to suggest. What do I do?**<br>
 *You can submit an issue on the [issues page](https://github.com/brendanprice2003/D2-Synergy/issues) for any questions, bugs, and feature suggestions that you may have.*
 
-**Question**<br>
-*Answer*
-
 ## Troubleshooting
 
 If you encounter long load times, bugs, or errors in the console, you should:
@@ -40,9 +37,7 @@ If you encounter long load times, bugs, or errors in the console, you should:
 
 **Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element", then selecting the "console" tab. If there is an error present in the console, read below for contact methods or make a [GitHub issue](https://github.com/brendanprice2003/D2-Synergy/issues)
 
-> Please reach out and I will always help.
-
 ## Contact 
 * [Discord](https://discord.gg/6Dbs5tCtZW)
-* [Contact me (Twitter)](https://twitter.com/_devbrendan)
+* [Twitter](https://twitter.com/_devbrendan)
 * [Submit an issue](https://github.com/brendanprice2003/D2-Synergy/issues)
