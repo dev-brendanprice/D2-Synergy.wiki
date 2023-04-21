@@ -17,7 +17,7 @@
 
 1. To Authenticate with your Destiny account navigate to the [home page](https://d2synergy.com/) of D2 Synergy
 2. Click "Authorize with Bungie.net"
-3. You should now see the following page, of which displays a selection of platforms. Select your corresponding platform.
+3. You should now see the next page, of which displays a selection of platforms. Select your corresponding platform.
 4. Follow the sign-in instructions on-screen and it will redirect you back to D2 Synergy.
 
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
