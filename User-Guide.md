@@ -15,8 +15,6 @@
 
 > This does NOT mean that the API can be used in malicious ways; Bungie implements various methods to counteract bad actors. Think of the API as a read/change-only middleman between your profile data and a third-party application i.e. this means that the API is not able to delete items from your profile.
 
-You can either watch [this video](), or follow the steps shown below.
-
 1. To Authenticate with your Destiny account navigate to the [home page](https://d2synergy.com/) of D2 Synergy
 2. Click "Authorize with Bungie.net"
 3. You should now see the following page, of which displays a selection of platforms. Select your corresponding platform.
