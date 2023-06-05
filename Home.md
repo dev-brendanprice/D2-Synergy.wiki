@@ -7,7 +7,7 @@
 <br>
 
 ## Contact
-Twitter: [_brendanprice](https://twitter.com/_brendanprice)
+Twitter: [_brendanprice](https://twitter.com/_brendanprice)<br>
 Discord: brendanprice#0001
 
 ## Contribution
