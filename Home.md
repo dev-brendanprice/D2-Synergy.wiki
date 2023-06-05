@@ -7,8 +7,8 @@
 <br>
 
 ## Contact
-Twitter: [_brendanprice](https://twitter.com/_brendanprice)<br>
-Discord: brendanprice#0001
+*Twitter*: [_brendanprice](https://twitter.com/_brendanprice)<br>
+*Discord*: brendanprice#0001
 
 ## Contribution
 * [Developer Guide](https://github.com/brendanprice2003/D2-Synergy/wiki/Developer-Guide)
