@@ -4,7 +4,7 @@
 
 * [How to use Synergy]()
   * [Authentication](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#authenticating-with-your-destiny-account)
-  * [Using D2S](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#using-d2s)
+  * [Using Synergy](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#using-d2s)
 <br><br>
 * [Questions and Answers](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#questions-and-answers)
 * [Troubleshooting](https://github.com/brendanprice2003/D2-Synergy/wiki/User-Guide#troubleshooting--contact-me)
