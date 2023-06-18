@@ -23,7 +23,7 @@
 
 *From this point on Synergy will load all of your profile data like progression and inventory items.*
 
-## Using D2S
+## Using Synergy
 to:do
 
 ## Questions and Answers
