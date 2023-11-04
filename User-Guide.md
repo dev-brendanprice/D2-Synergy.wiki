@@ -42,6 +42,5 @@ If you encounter long load times, bugs, or errors in the console, you should:
 **Note:** To open the console press `Ctrl+Shift+J`, `F12` or by right clicking on the page and selecting "inspect element", then selecting the "console" tab. If there is an error present in the console, read below for contact methods or make a [GitHub issue](https://github.com/brendanprice2003/D2-Synergy/issues)
 
 ## Contact 
-* [Discord](https://discord.gg/6Dbs5tCtZW)
 * [Twitter](https://twitter.com/_devbrendan)
 * [Submit an issue](https://github.com/brendanprice2003/D2-Synergy/issues)
